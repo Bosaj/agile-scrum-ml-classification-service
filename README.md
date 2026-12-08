@@ -90,6 +90,9 @@ Comprehensive architectural explanations, step-by-step lab walk-throughs, and me
 
 ```bash
 # Clone the repository
+
+**Live showcase:** <https://bosaj.github.io/agile-scrum-ml-classification-service/> (README and notebooks rendered on GitHub Pages)
+
 git clone https://github.com/Bosaj/agile-scrum-ml-classification-service.git
 cd agile-scrum-ml-classification-service
 
